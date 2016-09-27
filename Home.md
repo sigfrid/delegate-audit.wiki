@@ -1,3 +1,5 @@
-r = Role.new(name: 'user')
-r.activities << Activity.first
-a = Audited.new(r)Welcome to the delegate-audit wiki!
+```
+ r = Role.new(name: 'user')
+ a = Audited.new(r)
+ a.save
+```
